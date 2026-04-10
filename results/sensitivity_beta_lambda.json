@@ -1,0 +1,153 @@
+{
+  "config": {
+    "seeds": [
+      42,
+      123,
+      256
+    ],
+    "timesteps": 150000,
+    "variant": "A"
+  },
+  "results": [
+    {
+      "beta": 1.0,
+      "lambda": 100.0,
+      "seed": 42,
+      "reward": -22149.806247665623,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2201692304764387,
+      "avg_c_energy": 0.1100480685471379,
+      "avg_c_peak": 2.418757302804169,
+      "avg_c_safety": 0.0,
+      "train_time": 349.1796751022339
+    },
+    {
+      "beta": 1.0,
+      "lambda": 100.0,
+      "seed": 123,
+      "reward": -22159.54868208861,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.220217656614247,
+      "avg_c_energy": 0.11004270384198152,
+      "avg_c_peak": 2.419874944529821,
+      "avg_c_safety": 0.0,
+      "train_time": 362.18605732917786
+    },
+    {
+      "beta": 1.0,
+      "lambda": 100.0,
+      "seed": 256,
+      "reward": -22150.870338194538,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2201934281623055,
+      "avg_c_energy": 0.1100434267826878,
+      "avg_c_peak": 2.4188834299583437,
+      "avg_c_safety": 0.0,
+      "train_time": 344.87652492523193
+    },
+    {
+      "beta": 3.0,
+      "lambda": 100.0,
+      "seed": 42,
+      "reward": -64536.66344770035,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.220249951170305,
+      "avg_c_energy": 0.11004772341936414,
+      "avg_c_peak": 7.257992400761551,
+      "avg_c_safety": 0.0,
+      "train_time": 10855.147234916687
+    },
+    {
+      "beta": 3.0,
+      "lambda": 100.0,
+      "seed": 123,
+      "reward": -64547.26158653092,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2202195715823088,
+      "avg_c_energy": 0.11005161096181312,
+      "avg_c_peak": 7.259198484543558,
+      "avg_c_safety": 0.0,
+      "train_time": 347.9313895702362
+    },
+    {
+      "beta": 3.0,
+      "lambda": 100.0,
+      "seed": 256,
+      "reward": -64546.976116977115,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2201344672539882,
+      "avg_c_energy": 0.11005171113076033,
+      "avg_c_peak": 7.259165792805492,
+      "avg_c_safety": 0.0,
+      "train_time": 346.62053084373474
+    },
+    {
+      "beta": 6.0,
+      "lambda": 100.0,
+      "seed": 42,
+      "reward": -128151.36036601236,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2202918694798723,
+      "avg_c_energy": 0.11000465914198354,
+      "avg_c_peak": 14.520816252607405,
+      "avg_c_safety": 0.0,
+      "train_time": 345.4312608242035
+    },
+    {
+      "beta": 6.0,
+      "lambda": 100.0,
+      "seed": 123,
+      "reward": -128063.15071232518,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2199693697147758,
+      "avg_c_energy": 0.11004175639664882,
+      "avg_c_peak": 14.510708410554702,
+      "avg_c_safety": 0.0,
+      "train_time": 249804.34546208382
+    },
+    {
+      "beta": 6.0,
+      "lambda": 100.0,
+      "seed": 256,
+      "reward": -128081.07279517378,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.220166909589535,
+      "avg_c_energy": 0.11005080811197086,
+      "avg_c_peak": 14.512745492284619,
+      "avg_c_safety": 0.0,
+      "train_time": 357.8064589500427
+    },
+    {
+      "beta": 9.0,
+      "lambda": 100.0,
+      "seed": 42,
+      "reward": -191638.0120728795,
+      "violations": 0,
+      "violation_rate": 0.0,
+      "peak_load": 7.980433464050293,
+      "mean_peak": 1.2201629006978494,
+      "avg_c_energy": 0.11005042660815564,
+      "avg_c_peak": 21.768932570638423,
+      "avg_c_safety": 0.0,
+      "train_time": 18342.436220884323
+    }
+  ]
+}

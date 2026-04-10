@@ -1,0 +1,1187 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   viewBox="0 0 1301.952 457.92456"
+   version="1.1"
+   id="svg124"
+   sodipodi:docname="academic_tide_ppo_architecture_FIN2.svg"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   width="1301.952"
+   height="457.92456"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview124"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="1.63"
+     inkscape:cx="569.93865"
+     inkscape:cy="277.60736"
+     inkscape:window-width="2560"
+     inkscape:window-height="1361"
+     inkscape:window-x="-9"
+     inkscape:window-y="-9"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg124"
+     inkscape:clip-to-page="false" />
+  <defs
+     id="defs4">
+    <marker
+       markerWidth="0.63628411"
+       markerHeight="0.99999994"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       id="CapButt"
+       viewBox="0 0 0.63628413 1"
+       inkscape:stockid="Butt cap"
+       style="overflow:visible"
+       preserveAspectRatio="xMidYMid"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         style="fill:context-stroke;stroke-linecap:butt"
+         d="M 0,-1 H 0.585 C 1.107,-1 1.369,-0.369 1,0 1.369,0.369 1.107,1 0.585,1 H 0 L -0.1,0 Z"
+         sodipodi:nodetypes="sssssscsss"
+         transform="scale(0.5)"
+         id="path64" />
+    </marker>
+    <!-- Arrow markers -->
+    <marker
+       id="arrowhead"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,6 0,0 8,3 "
+         fill="#000000"
+         id="polygon1" />
+    </marker>
+    <marker
+       id="arrowhead-orange"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,6 0,0 8,3 "
+         fill="#d2691e"
+         id="polygon2" />
+    </marker>
+    <marker
+       id="arrowhead-blue"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,6 0,0 8,3 "
+         fill="#2e5c8a"
+         id="polygon3" />
+    </marker>
+    <marker
+       id="arrowhead-dashed"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,6 0,0 8,3 "
+         fill="#666666"
+         id="polygon4" />
+    </marker>
+    <marker
+       id="arrowhead-dashed-0"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,0 8,3 0,6 "
+         fill="#666666"
+         id="polygon4-9" />
+    </marker>
+    <marker
+       id="arrowhead-orange-4"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,0 8,3 0,6 "
+         fill="#d2691e"
+         id="polygon2-5" />
+    </marker>
+    <marker
+       id="arrowhead-orange-4-2"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="8,3 0,6 0,0 "
+         fill="#d2691e"
+         id="polygon2-5-7" />
+    </marker>
+    <marker
+       id="arrowhead-4"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto"
+       viewBox="0 0 8 6"
+       preserveAspectRatio="xMidYMid">
+      <polygon
+         points="0,0 8,3 0,6 "
+         fill="#000000"
+         id="polygon1-2" />
+    </marker>
+    <marker
+       id="arrowhead-dashed-4"
+       markerWidth="8"
+       markerHeight="6"
+       refX="7"
+       refY="3"
+       orient="auto">
+      <polygon
+         points="0,0 8,3 0,6 "
+         fill="#666666"
+         id="polygon4-5" />
+    </marker>
+  </defs>
+  <!-- Title -->
+  <!-- ============ INPUT LAYER ============ -->
+  <rect
+     x="0.99997997"
+     y="12.075836"
+     width="179.99336"
+     height="100"
+     fill="none"
+     stroke="#000000"
+     stroke-width="1.99996"
+     id="rect4" />
+  <text
+     x="92.972054"
+     y="64.969376"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text5"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">Historical Data</text>
+  <text
+     x="90.998329"
+     y="88.653145"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     text-anchor="middle"
+     font-style="italic"
+     id="text7"
+     transform="scale(0.9999816,1.0000184)"
+     style="stroke-width:0.999982">Y<tspan
+   baseline-shift="sub"
+   font-size="9.99982px"
+   id="tspan5"
+   style="stroke-width:0.999982">t−L:t</tspan> ∈ ℝ<tspan
+   baseline-shift="super"
+   font-size="9.99982px"
+   id="tspan7"
+   style="stroke-width:0.999982">L×d<tspan
+   baseline-shift="sub"
+   id="tspan6"
+   style="stroke-width:0.999982">y</tspan></tspan></text>
+  <rect
+     x="0.99997997"
+     y="142.07584"
+     width="179.99336"
+     height="100"
+     fill="none"
+     stroke="#000000"
+     stroke-width="1.99996"
+     id="rect10" />
+  <text
+     x="93.629959"
+     y="185.75662"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text11"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">Future Covariates</text>
+  <text
+     x="90.998337"
+     y="214.04556"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     text-anchor="middle"
+     font-style="italic"
+     id="text13"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">X<tspan
+   baseline-shift="sub"
+   font-size="9.99982px"
+   id="tspan11"
+   style="stroke-width:0.999982">t:t+H</tspan> ∈ ℝ<tspan
+   baseline-shift="super"
+   font-size="9.99982px"
+   id="tspan13"
+   style="stroke-width:0.999982">H×d<tspan
+   baseline-shift="sub"
+   id="tspan12"
+   style="stroke-width:0.999982">x</tspan></tspan></text>
+  <rect
+     x="0.99997997"
+     y="272.07584"
+     width="179.99336"
+     height="90"
+     fill="none"
+     stroke="#000000"
+     stroke-width="1.99996"
+     id="rect15" />
+  <text
+     x="95.603683"
+     y="322.33304"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text16"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">Physical State</text>
+  <!-- ============ TIDE MODULE (FROZEN) ============ -->
+  <rect
+     x="230.9915"
+     y="12.075837"
+     width="279.98965"
+     height="350"
+     fill="#fff5e6"
+     stroke="#d2691e"
+     stroke-width="2.49995"
+     id="rect21" />
+  <rect
+     x="230.9915"
+     y="12.075837"
+     width="279.98965"
+     height="40"
+     fill="#ffe4b5"
+     stroke="#d2691e"
+     stroke-width="2.49995"
+     id="rect22" />
+  <text
+     x="373.62482"
+     y="36.943577"
+     font-family="'Times New Roman', serif"
+     font-size="13.9997px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text22"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">TiDE Module</text>
+  <rect
+     x="250.99075"
+     y="67.075829"
+     width="239.99115"
+     height="35"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1.49997"
+     id="rect23" />
+  <text
+     x="370.99319"
+     y="89.074188"
+     font-family="'Times New Roman', serif"
+     font-size="10.9998px"
+     text-anchor="middle"
+     id="text24"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Feature Projection</text>
+  <rect
+     x="250.99075"
+     y="117.07584"
+     width="239.99115"
+     height="50"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1.49997"
+     id="rect24" />
+  <text
+     x="371.65109"
+     y="144.59949"
+     font-family="'Times New Roman', serif"
+     font-size="10.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text25"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Dense Encoder (N layers)</text>
+  <rect
+     x="250.99075"
+     y="182.07584"
+     width="239.99115"
+     height="50"
+     fill="#fffacd"
+     stroke="#daa520"
+     stroke-width="1.99996"
+     id="rect27" />
+  <text
+     x="370.99319"
+     y="208.94041"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text28"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Latent Context Embedding</text>
+  <rect
+     x="250.99075"
+     y="247.07582"
+     width="239.99115"
+     height="35"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1.49997"
+     id="rect31" />
+  <text
+     x="370.99319"
+     y="269.07086"
+     font-family="'Times New Roman', serif"
+     font-size="10.9998px"
+     text-anchor="middle"
+     id="text32"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Dense Decoder (offline only)</text>
+  <rect
+     x="250.99075"
+     y="297.07584"
+     width="239.99115"
+     height="40"
+     fill="#f0f0f0"
+     stroke="#999999"
+     stroke-width="1.49997"
+     stroke-dasharray="4, 3"
+     id="rect32" />
+  <text
+     x="370.99319"
+     y="314.07001"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     text-anchor="middle"
+     fill="#666666"
+     id="text34"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">ŷ<tspan
+   baseline-shift="sub"
+   font-size="7.99985px"
+   id="tspan32"
+   style="stroke-width:0.999982">t+1:t+H</tspan> ∈ ℝ<tspan
+   baseline-shift="super"
+   font-size="7.99985px"
+   id="tspan34"
+   style="stroke-width:0.999982">H×d<tspan
+   baseline-shift="sub"
+   id="tspan33"
+   style="stroke-width:0.999982">y</tspan></tspan></text>
+  <text
+     x="370.99319"
+     y="329.06973"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     text-anchor="middle"
+     fill="#666666"
+     font-style="italic"
+     id="text35"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">(not used for control)</text>
+  <text
+     x="370.99319"
+     y="387.06866"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text36"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <text
+     x="240.99557"
+     y="402.06839"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text37"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <!-- ============ STATE AGGREGATION ============ -->
+  <rect
+     x="560.97931"
+     y="132.07584"
+     width="159.99409"
+     height="230"
+     fill="#e8f5e9"
+     stroke="#2e7d32"
+     stroke-width="1.99996"
+     id="rect38" />
+  <text
+     x="640.98822"
+     y="152.07304"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text39"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">State Vector</text>
+  <text
+     x="640.98822"
+     y="170.07271"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text40"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Construction</text>
+  <rect
+     x="575.97876"
+     y="187.07584"
+     width="129.99521"
+     height="35"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="0.999982"
+     id="rect40" />
+  <text
+     x="641.64612"
+     y="207.30887"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     text-anchor="middle"
+     id="text41"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Current Measurement</text>
+  <text
+     x="640.98822"
+     y="237.07146"
+     font-family="'Times New Roman', serif"
+     font-size="15.9997px"
+     text-anchor="middle"
+     id="text43"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">⊕</text>
+  <rect
+     x="575.97876"
+     y="247.07582"
+     width="129.99521"
+     height="35"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="0.999982"
+     id="rect43" />
+  <text
+     x="642.96191"
+     y="265.99197"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     text-anchor="middle"
+     id="text44"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Future Prices</text>
+  <text
+     x="640.98822"
+     y="297.07034"
+     font-family="'Times New Roman', serif"
+     font-size="15.9997px"
+     text-anchor="middle"
+     id="text46"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">⊕</text>
+  <rect
+     x="575.97876"
+     y="305.23535"
+     width="129.99521"
+     height="35"
+     fill="#ffe4b5"
+     stroke="#d2691e"
+     stroke-width="1.49997"
+     id="rect46" />
+  <text
+     x="642.96198"
+     y="325.33298"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     text-anchor="middle"
+     id="text47"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">TiDE Latent</text>
+  <text
+     x="640.98822"
+     y="384.06873"
+     font-family="'Times New Roman', serif"
+     font-size="10.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text50"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <text
+     x="640.98822"
+     y="399.06845"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     text-anchor="middle"
+     font-style="italic"
+     id="text51"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <!-- ============ PPO AGENT (TRAINABLE) ============ -->
+  <rect
+     x="770.97156"
+     y="12.075837"
+     width="299.98892"
+     height="350"
+     fill="#e3f2fd"
+     stroke="#2e5c8a"
+     stroke-width="2.49995"
+     id="rect51" />
+  <rect
+     x="770.97156"
+     y="12.075837"
+     width="299.98892"
+     height="40"
+     fill="#bbdefb"
+     stroke="#2e5c8a"
+     stroke-width="2.49995"
+     id="rect52" />
+  <text
+     x="921.64093"
+     y="35.627811"
+     font-family="'Times New Roman', serif"
+     font-size="13.9997px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text52"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">PPO Agent</text>
+  <rect
+     x="790.97083"
+     y="72.075829"
+     width="259.99042"
+     height="100"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1.49997"
+     id="rect53" />
+  <text
+     x="920.32513"
+     y="127.59979"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text54"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Actor Network π(<tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan26">a</tspan>|<tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan20">Ŝ</tspan><tspan
+   id="tspan23"
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:65%;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic';baseline-shift:sub">t</tspan>)</text>
+  <rect
+     x="790.97083"
+     y="187.07584"
+     width="259.99042"
+     height="55"
+     fill="#c8e6c9"
+     stroke="#2e7d32"
+     stroke-width="1.49997"
+     id="rect57" />
+  <text
+     x="926.90417"
+     y="220.22968"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text60"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Action: <tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan27">a</tspan><tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan28">t</tspan> ∼ 𝒩(<tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan29">μ<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan30">t</tspan></tspan>, <tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan31">σ<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan35">t</tspan></tspan><tspan
+   style="font-size:65%;baseline-shift:super"
+   id="tspan36">2</tspan>)</text>
+  <rect
+     x="790.97083"
+     y="257.07581"
+     width="259.99042"
+     height="75"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="1.49997"
+     id="rect61" />
+  <text
+     x="926.90417"
+     y="299.43872"
+     font-family="'Times New Roman', serif"
+     font-size="11.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text62"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Critic Network <tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'"
+   id="tspan10">V</tspan>(<tspan
+   id="tspan25"
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic'">Ŝ</tspan><tspan
+   style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:65%;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic';baseline-shift:sub"
+   id="tspan14">t</tspan>)</text>
+  <text
+     x="920.98303"
+     y="387.06866"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text65"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <text
+     x="780.9856"
+     y="402.06839"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text66"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <text
+     x="780.9856"
+     y="415.06815"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text67"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982" />
+  <!-- ============ ENVIRONMENT ============ -->
+  <rect
+     x="1120.9586"
+     y="132.07584"
+     width="179.99336"
+     height="230"
+     fill="#fff3e0"
+     stroke="#e65100"
+     stroke-width="1.99996"
+     id="rect67" />
+  <text
+     x="1210.9777"
+     y="152.07303"
+     font-family="'Times New Roman', serif"
+     font-size="12.9998px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text68"
+     transform="scale(0.99998158,1.0000184)"
+     style="stroke-width:0.999982">Environment</text>
+  <text
+     x="1210.9777"
+     y="170.07269"
+     font-family="'Times New Roman', serif"
+     font-size="10.9998px"
+     text-anchor="middle"
+     font-style="italic"
+     id="text69"
+     transform="scale(0.99998158,1.0000184)"
+     style="stroke-width:0.999982">(CityLearn)</text>
+  <rect
+     x="1135.9581"
+     y="187.07584"
+     width="149.99446"
+     height="60"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="0.999982"
+     id="rect69" />
+  <text
+     x="1213.6093"
+     y="222.46646"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text70"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">System Dynamics</text>
+  <rect
+     x="1135.9581"
+     y="262.07584"
+     width="149.99446"
+     height="85"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="0.999982"
+     id="rect76" />
+  <text
+     x="1211.6355"
+     y="306.01755"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text77"
+     transform="scale(0.99998159,1.0000184)"
+     style="stroke-width:0.999982">Reward Function</text>
+  <!-- ============ DATA FLOW ARROWS ============ -->
+  <!-- Input to TiDE -->
+  <text
+     x="205.99622"
+     y="57.074787"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     fill="#d2691e"
+     font-style="italic"
+     id="text84"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Y<tspan
+   baseline-shift="sub"
+   font-size="6.99987px"
+   id="tspan83"
+   style="stroke-width:0.999982">t−L:t</tspan></text>
+  <text
+     x="202.33508"
+     y="182.90935"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     fill="#d2691e"
+     font-style="italic"
+     id="text85"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">X<tspan
+   baseline-shift="sub"
+   font-size="6.99987px"
+   id="tspan84"
+   style="stroke-width:0.999982">t:t+H</tspan></text>
+  <!-- Current state to aggregation -->
+  <!-- TiDE to aggregation (h_t) -->
+  <line
+     x1="510.98117"
+     y1="207.07584"
+     x2="560.97931"
+     y2="207.07584"
+     stroke="#d2691e"
+     stroke-width="2.49995"
+     marker-end="url(#arrowhead-orange)"
+     id="line86" />
+  <text
+     x="518.30688"
+     y="194.9381"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     fill="#d2691e"
+     font-weight="bold"
+     font-style="italic"
+     id="text87"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Latent e<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan1">t</tspan></text>
+  <!-- Future prices to aggregation -->
+  <!-- Aggregated state to PPO -->
+  <line
+     x1="720.97339"
+     y1="247.07582"
+     x2="770.97156"
+     y2="247.07582"
+     stroke="#2e7d32"
+     stroke-width="2.49995"
+     marker-end="url(#arrowhead)"
+     id="line88"
+     style="stroke:#000000" />
+  <text
+     x="754.15637"
+     y="235.7643"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     font-style="italic"
+     id="text89"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Ŝ<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan16">t</tspan></text>
+  <text
+     x="650.28442"
+     y="377.64398"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     font-style="italic"
+     id="text89-8"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">S<tspan
+   baseline-shift="sub"
+   font-size="7.99985px"
+   id="tspan88-2"
+   style="stroke-width:0.999982">t</tspan></text>
+  <text
+     x="75.964943"
+     y="8.3437414"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     font-style="italic"
+     id="text89-8-1"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">S<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan22">t+</tspan><tspan
+   style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:65%;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold';baseline-shift:sub"
+   id="tspan19">1</tspan></text>
+  <!-- Action to environment -->
+  <line
+     x1="1070.9604"
+     y1="217.07584"
+     x2="1120.9586"
+     y2="217.07584"
+     stroke="#2e7d32"
+     stroke-width="2.49995"
+     marker-end="url(#arrowhead)"
+     id="line89" />
+  <text
+     x="1081.199"
+     y="206.3792"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     font-style="italic"
+     id="text90"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982"><tspan
+   style="font-size:9.33333px"
+   id="tspan17">Action</tspan> a<tspan
+   style="font-size:65%;baseline-shift:sub"
+   id="tspan18">t</tspan></text>
+  <text
+     x="1081.8719"
+     y="25.902843"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     font-style="italic"
+     id="text90-9"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:1.5;stroke-dasharray:none">Reward R<tspan
+   style="font-size:65%;baseline-shift:sub;stroke-width:1.5;stroke-dasharray:none"
+   id="tspan8">t</tspan></text>
+  <!-- Reward (dashed) -->
+  <line
+     x1="1210.9553"
+     y1="132.07584"
+     x2="1210.9553"
+     y2="32.075836"
+     stroke="#666666"
+     stroke-width="1.49997"
+     stroke-dasharray="5, 3"
+     marker-end="url(#arrowhead-dashed)"
+     id="line90"
+     style="marker-end:url(#CapButt)" />
+  <line
+     x1="1208.1582"
+     y1="32.075836"
+     x2="1072.6091"
+     y2="32.075836"
+     stroke="#666666"
+     stroke-width="1.49997"
+     stroke-dasharray="5, 3"
+     marker-end="url(#arrowhead-dashed)"
+     id="line91" />
+  <!-- Next state (dashed) -->
+  <line
+     x1="1214.6615"
+     y1="395.04788"
+     x2="86.10173"
+     y2="395.04788"
+     stroke="#666666"
+     stroke-width="1.57012"
+     stroke-dasharray="5, 3"
+     id="line92"
+     style="stroke-dasharray:4.99991, 2.99994;stroke-dashoffset:1.41311" />
+  <line
+     x1="1215.3398"
+     y1="396.27347"
+     x2="1215.3398"
+     y2="366.27359"
+     stroke="#666666"
+     stroke-width="0.255996"
+     stroke-dasharray="5, 3"
+     id="line92-2"
+     style="stroke-width:1.05598;stroke-dasharray:8.44784, 1.05598;stroke-dashoffset:0.633588" />
+  <line
+     x1="87.500282"
+     y1="393.1954"
+     x2="87.500282"
+     y2="365.11392"
+     stroke="#666666"
+     stroke-width="1.18492"
+     stroke-dasharray="5, 3"
+     marker-end="url(#arrowhead-dashed)"
+     id="line93"
+     inkscape:transform-center-x="14.684775"
+     inkscape:transform-center-y="10.382672" />
+  <!-- ============ BOTTOM ANNOTATIONS ============ -->
+  <!-- Training stages -->
+  <!-- Performance metrics -->
+  <!-- Legend -->
+  <rect
+     x="117.32439"
+     y="407.42456"
+     width="1069.9606"
+     height="50"
+     fill="#ffffff"
+     stroke="#000000"
+     stroke-width="0.999982"
+     id="rect111" />
+  <text
+     x="182.36992"
+     y="437.88733"
+     font-family="'Times New Roman', serif"
+     font-size="9.99982px"
+     font-weight="bold"
+     id="text112"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Legend:</text>
+  <line
+     x1="265.78973"
+     y1="436.15103"
+     x2="305.78827"
+     y2="436.15103"
+     stroke="#d2691e"
+     stroke-width="1.99996"
+     marker-end="url(#arrowhead-orange)"
+     id="line112" />
+  <line
+     x1="183.27997"
+     y1="71.6073"
+     x2="228.60632"
+     y2="71.6073"
+     stroke="#d2691e"
+     stroke-width="2.129"
+     marker-end="url(#arrowhead-orange-4)"
+     id="line112-1"
+     style="marker-end:url(#arrowhead-orange-4)" />
+  <line
+     x1="182.42885"
+     y1="199.53287"
+     x2="227.75523"
+     y2="199.53287"
+     stroke="#d2691e"
+     stroke-width="2.129"
+     marker-end="url(#arrowhead-orange-4-2)"
+     id="line112-1-1"
+     style="marker-end:url(#arrowhead-orange-4-2)" />
+  <text
+     x="345.83682"
+     y="438.52896"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text113"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Forecasting flow</text>
+  <line
+     x1="433.60144"
+     y1="437.65482"
+     x2="473.59998"
+     y2="437.65482"
+     stroke="#2e7d32"
+     stroke-width="1.99996"
+     marker-end="url(#arrowhead)"
+     id="line113" />
+  <text
+     x="515.66711"
+     y="440.03275"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text114"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Control signal</text>
+  <line
+     x1="608.40027"
+     y1="437.54465"
+     x2="648.39886"
+     y2="437.54465"
+     stroke="#666666"
+     stroke-width="1.49997"
+     stroke-dasharray="5, 3"
+     marker-end="url(#arrowhead-dashed)"
+     id="line114" />
+  <text
+     x="690.46918"
+     y="439.50125"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text115"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Feedback (reward/state)</text>
+  <rect
+     x="807.99139"
+     y="428.15103"
+     width="49.998154"
+     height="18"
+     fill="#fff5e6"
+     stroke="#d2691e"
+     stroke-width="1.49997"
+     id="rect115" />
+  <text
+     x="901.45728"
+     y="437.77716"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text116"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Frozen</text>
+  <rect
+     x="1004.7623"
+     y="425.89542"
+     width="49.998154"
+     height="18"
+     fill="#e3f2fd"
+     stroke="#2e5c8a"
+     stroke-width="1.49997"
+     id="rect116" />
+  <text
+     x="1094.6732"
+     y="436.05304"
+     font-family="'Times New Roman', serif"
+     font-size="8.99983px"
+     id="text117"
+     transform="scale(0.99998151,1.0000185)"
+     style="stroke-width:0.999982">Trainable</text>
+  <!-- Dimensions note -->
+  <path
+     style="fill:#000000;stroke-width:1.50097;stroke-dasharray:none;stroke-dashoffset:0.6936"
+     d="m 523.00869,420.18773 119.57601,4.1958"
+     id="path126" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:1.16298;stroke-dasharray:none;stroke-dashoffset:0.6936;marker-end:url(#arrowhead)"
+     d="m 118.8278,365.64227 v 17.48252 h 524.45617 l -0.69927,-18.18182 v -2.7972"
+     id="path128" />
+  <ellipse
+     id="path129"
+     style="fill:#000000;stroke:#000000;stroke-width:0.999982"
+     cx="118.8278"
+     cy="363.5444"
+     rx="0.40941733"
+     ry="0.40943244" />
+  <ellipse
+     id="path130"
+     style="fill:#000000;stroke:#000000;stroke-width:0.999982"
+     cx="119.52706"
+     cy="364.24368"
+     rx="0.40941733"
+     ry="0.40943244" />
+  <path
+     style="fill:none;stroke:#000000;stroke-width:1.16298;stroke-dasharray:none;stroke-dashoffset:0.6936;marker-end:url(#arrowhead)"
+     d="m 179.56482,218.542 h 23.30741 V 373.42922 H 614.8871 v -12.03007"
+     id="path132" />
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:18.6667px;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Bold Italic';writing-mode:lr-tb;direction:ltr;fill:none;stroke:#666666;stroke-width:2.9433;stroke-dasharray:5.00634, 3.0038"
+     x="1077.439"
+     y="24.240496"
+     id="text4"><tspan
+       sodipodi:role="line"
+       id="tspan4"
+       x="1077.439"
+       y="24.240496" /></text>
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:16px;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Italic';writing-mode:lr-tb;direction:ltr;fill:#060606;stroke:#000000;stroke-width:1.5"
+     x="72.256111"
+     y="381.55759"
+     id="text2"><tspan
+       sodipodi:role="line"
+       id="tspan2"
+       x="72.256111"
+       y="381.55759" /></text>
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Italic';writing-mode:lr-tb;direction:ltr;fill:#060606;stroke:#000000;stroke-width:0.1;stroke-dasharray:none"
+     x="73.170746"
+     y="384.91122"
+     id="text3"><tspan
+       sodipodi:role="line"
+       id="tspan3"
+       x="73.170746"
+       y="384.91122" /></text>
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.6667px;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Italic';writing-mode:lr-tb;direction:ltr;fill:#060606;stroke:#000000;stroke-width:0.1;stroke-dasharray:none"
+     x="39.939041"
+     y="387.35025"
+     id="text9"><tspan
+       sodipodi:role="line"
+       id="tspan9"
+       x="39.939041"
+       y="387.35025">Next State</tspan></text>
+  <text
+     xml:space="preserve"
+     style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.33333px;font-family:'Times New Roman', serif;-inkscape-font-specification:'Times New Roman, serif Italic';writing-mode:lr-tb;direction:ltr;fill:#060606;stroke:#000000;stroke-width:0.1;stroke-dasharray:none"
+     x="722.54901"
+     y="224.22456"
+     id="text15"><tspan
+       sodipodi:role="line"
+       id="tspan15"
+       x="722.54901"
+       y="224.22456">Observation</tspan></text>
+  <path
+     style="fill:#060606;stroke:#666666;stroke-width:1.49997;stroke-dasharray:5, 3;marker-end:url(#CapButt)"
+     d="M 1222.6852,132.40741 1221.7593,6.4814815"
+     id="path1" />
+  <path
+     style="fill:#060606;stroke:#666666;stroke-width:1.4972;stroke-dasharray:4.99076, 2.99446;marker-end:url(#CapButt)"
+     d="M 1221.7123,4.0006535 H 94.855028 V 3.4281592"
+     id="path2" />
+  <path
+     style="fill:#060606;stroke:#666666;stroke-width:1.19038;stroke-dasharray:3.96801, 2.38081;marker-end:url(#arrowhead-dashed)"
+     d="M 93.714286,3.8306994 V 17.866341"
+     id="path3" />
+  <text
+     x="649.79663"
+     y="353.69675"
+     font-family="'Times New Roman', serif"
+     font-size="11px"
+     font-weight="bold"
+     text-anchor="middle"
+     id="text50-7">S<tspan
+   baseline-shift="sub"
+   font-size="9px"
+   id="tspan49">t</tspan> ∈ ℝ<tspan
+   baseline-shift="super"
+   font-size="9px"
+   id="tspan50">54</tspan></text>
+</svg>
